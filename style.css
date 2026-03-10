@@ -1,0 +1,69 @@
+body {
+    font-family: Georgia, serif;
+    background: #efefef;
+}
+
+.cv-container {
+    background: white;
+    max-width: 900px;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+/* HEADER */
+
+.name {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.job-title {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.contact {
+    font-size: 13px;
+    color: #555;
+}
+
+/* SECTIONS */
+
+.section-title {
+    color: #2c8ca6;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* TITLES */
+
+.title {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.date {
+    color: #555;
+    font-size: 13px;
+}
+
+/* TEXT */
+
+p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* COLUMN DIVIDER */
+
+.left {
+    border-right: 2px dotted #ccc;
+    padding-right: 25px;
+}
+
+.right {
+    padding-left: 25px;
+}
